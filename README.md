@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/Nitika1621/dsa-practice/tree/master/1094-car-pooling) |
 | [1480-running-sum-of-1d-array](https://github.com/Nitika1621/dsa-practice/tree/master/1480-running-sum-of-1d-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/Nitika1621/dsa-practice/tree/master/1710-maximum-units-on-a-truck) |
+| [1732-find-the-highest-altitude](https://github.com/Nitika1621/dsa-practice/tree/master/1732-find-the-highest-altitude) |
 ## Binary Search
 |  |
 | ------- |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1094-car-pooling](https://github.com/Nitika1621/dsa-practice/tree/master/1094-car-pooling) |
 | [1480-running-sum-of-1d-array](https://github.com/Nitika1621/dsa-practice/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/Nitika1621/dsa-practice/tree/master/1732-find-the-highest-altitude) |
 ## String Matching
 |  |
 | ------- |
